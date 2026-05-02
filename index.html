@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beast Gym | Strength Training & Fitness Coaching</title>
+    <meta
+      name="description"
+      content="Beast Gym is a high-energy fitness club for strength training, transformation programs, personal coaching, and group classes."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Beast Gym home">
+        <span class="brand-mark">B</span>
+        <span>Beast Gym</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#programs">Programs</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">Join Now</a>
+      <p id="userEmail" style="margin-left:10px;"></p>
+      <button onclick="logout()" class="button secondary">Logout</button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Beast Gym introduction">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Strength • Conditioning • Coaching</p>
+          <h1>Beast Gym</h1>
+          <p class="hero-copy">
+            Train with serious equipment, sharp coaching, and programs built to
+            make every week stronger than the last.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#pricing">View Memberships</a>
+            <a class="button secondary" href="#programs">Explore Programs</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="Gym highlights">
+          <article>
+            <strong>24+</strong>
+            <span>Weekly classes</span>
+          </article>
+          <article>
+            <strong>6 AM</strong>
+            <span>Early sessions</span>
+          </article>
+          <article>
+            <strong>1:1</strong>
+            <span>Personal coaching</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="intro-section">
+        <div>
+          <p class="section-label">Built For Progress</p>
+          <h2>A gym for people who want structure, energy, and results.</h2>
+        </div>
+        <p>
+          Beast Gym combines strength zones, conditioning lanes, recovery space,
+          and coach-led plans so beginners and experienced lifters both know
+          exactly what to do next.
+        </p>
+      </section>
+
+      <section class="programs" id="programs">
+        <div class="section-heading">
+          <p class="section-label">Programs</p>
+          <h2>Choose your training lane</h2>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <span>01</span>
+            <h3>Strength Lab</h3>
+            <p>Progressive lifting plans, rack work, and form coaching.</p>
+          </article>
+          <article class="program-card">
+            <span>02</span>
+            <h3>Beast Burn</h3>
+            <p>High-intensity circuits using sleds, ropes, bikes, and turf.</p>
+          </article>
+          <article class="program-card">
+            <span>03</span>
+            <h3>Personal Training</h3>
+            <p>Private coaching for muscle gain, fat loss, and confidence.</p>
+          </article>
+          <article class="program-card">
+            <span>04</span>
+            <h3>Mobility Reset</h3>
+            <p>Recovery sessions that improve movement and reduce stiffness.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section">
+        <div class="feature-panel">
+          <p class="section-label">Why Members Stay</p>
+          <h2>Everything is designed to keep momentum high.</h2>
+          <ul class="feature-list">
+            <li>Coach check-ins every month</li>
+            <li>Beginner-friendly lifting guidance</li>
+            <li>Clean strength floor and cardio zone</li>
+            <li>Body composition tracking</li>
+          </ul>
+        </div>
+        <div class="trainer-card">
+          <p class="section-label">Lead Coach</p>
+          <h3>Barka Teja</h3>
+          <p>
+            Certified strength coach focused on safe technique, measurable
+            progress, and training that fits real life.
+          </p>
+          <div class="coach-tags">
+            <span>Strength</span>
+            <span>Fat Loss</span>
+            <span>Mobility</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="schedule" id="schedule">
+        <div class="section-heading">
+          <p class="section-label">Schedule</p>
+          <h2>Popular class times</h2>
+        </div>
+        <div class="schedule-table" role="table" aria-label="Class schedule">
+          <div role="row">
+            <span role="cell">Monday</span>
+            <strong role="cell">Back+Biceps</strong>
+            <span role="cell">5:00 AM • 10:00 PM</span>
+          </div>
+          <div role="row">
+            <span role="cell">Tue</span>
+            <strong role="cell">Chest+Triceps</strong>
+            <span role="cell">6:30 AM • 6:30 PM</span>
+          </div>
+          <div role="row">
+            <span role="cell">Wednesday</span>
+            <strong role="cell">Biceps+Triceps</strong>
+            <span role="cell">8:00 AM • 8:00 PM</span>
+          </div>
+          <div role="row">
+            <span role="cell">Thursday</span>
+            <strong role="cell">Full Body Workout</strong>
+            <span role="cell">6:00 AM • 7:30 PM</span>
+          </div>
+          <div role="row">
+            <span role="cell">Fri</span>
+            <strong role="cell">Back+Chest</strong>
+            <span role="cell">6:00 AM • 7:30 PM</span>
+          </div>
+          <div role="row">
+            <span role="cell">Saturday</span>
+            <strong role="cell">Legs</strong>
+            <span role="cell">6:00 AM • 7:30 PM</span>
+
+
+          </div>
+        </div>
+      </section>
+
+      <section id="bmi" class="bmi-section">
+  <div class="section-heading">
+    <p class="section-label">Health Tool</p>
+    <h2>Check Your BMI</h2>
+  </div>
+
+  <div class="bmi-box">
+    <input type="number" id="weight" placeholder="Weight (kg)" />
+    <input type="number" id="height" placeholder="Height (m)" />
+
+    <button class="button primary" onclick="calculateBMI()">Calculate BMI</button>
+
+    <p id="bmiResult"></p>
+    <p id="bmiSuggestion"></p>
+    <canvas id="bmiChart"></canvas>
+  </div>
+</section>
+
+      <section class="pricing" id="pricing">
+        <div class="section-heading">
+          <p class="section-label">Memberships</p>
+          <h2>Simple plans for serious training</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <p class="price">₹1,499<span>/mo</span></p>
+            <p>Gym floor access, basic assessment, and locker room access.</p>
+            <a class="button secondary" href="#contact">Start</a>
+          </article>
+          <article class="price-card featured">
+            <div class="badge">Most Popular</div>
+            <h3>Beast Plus</h3>
+            <p class="price">₹2,999<span>/mo</span></p>
+            <p>Unlimited gym access, group classes, and monthly check-ins.</p>
+            <a class="button primary" href="#contact">Choose Plus</a>
+          </article>
+          <article class="price-card">
+            <h3>Elite Coaching</h3>
+            <p class="price">₹6,999<span>/mo</span></p>
+            <p>Personal training, nutrition guidance, and custom programming.</p>
+            <a class="button secondary" href="#contact">Book Coach</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-copy">
+          <p class="section-label">Visit Beast Gym</p>
+          <h2>Ready to start your next phase?</h2>
+          <p>
+            Send your details and the Beast Gym team will contact you about a
+            trial session, membership, or personal training plan.
+          </p>
+          <address>
+            H No - 13, 20--37/38, opp. HP Petrol Bunk, Himagiri Nagar, Westend Colony, Bandlaguda Jagir, Hyderabad, Telangana 500091<br />
+            Open daily: 5:00 AM - 10:00 PM<br />
+            Phone: +91 77939 19943
+          </address>
+        </div>
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="+91 00000 00000" />
+          </label>
+          <label>
+            Goal
+            <select name="goal">
+              <option>Build muscle</option>
+              <option>Lose fat</option>
+              <option>Improve fitness</option>
+              <option>Personal training</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Request Callback</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Beast Gym. Train hard. Recover smarter.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
